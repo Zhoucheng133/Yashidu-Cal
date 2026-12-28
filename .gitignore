@@ -1,2 +1,5 @@
 demo
 test
+.venv/
+__pycache__/
+*.pyc
